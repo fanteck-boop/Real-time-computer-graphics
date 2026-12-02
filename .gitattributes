@@ -169,3 +169,6 @@ Packages/packages-lock.json linguist-generated
 
 # Exceptions for .asset files such as lightning pre-baking
 LightingData.asset     binary
+
+# GitHub Pages cannot serve LFS files, so the hand-in PDF is stored as a normal file
+document.pdf -filter -diff -merge -text
