@@ -35,7 +35,3 @@ Exercise 9 is a Python app and not part of the Unity project. See `Ex9_Voxels/RE
 - `Docs/` has our notes for each exercise.
 - `Captures/` has the screenshots and videos used in the pictorial.
 - `Tools/` has the Python scripts used to build some of the shader graphs.
-
-## Generative AI
-
-We used Claude Code to build large parts of the exercises. Page 3 of the pictorial shows what we did and what Claude built for each exercise.
